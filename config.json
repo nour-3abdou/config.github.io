@@ -1,4 +1,4 @@
 {
-  "android": { "minVersion": "0.0.9", "updateUrl": "", "forceUpdate": false },
+  "android": { "minVersion": "0.0.9", "updateUrl": "", "forceUpdate": true },
   "ios": { "minVersion": "0.0.5", "updateUrl": "" , "forceUpdate" : false}
 }
